@@ -168,6 +168,6 @@ stores them, and avoids upload time on large files.
 
 ---
 
-*fast-image-upscaler · Updated 2026-12-10 · Shared under the MIT License*
+*fast-image-upscaler · Updated 2026-12-11 · Shared under the MIT License*
 
-<!-- rev 2026-12-10 -->
+<!-- rev 2026-12-11 -->
